@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetStyle - Loja Virtual</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">🐾 PetStyle</h1>
+      <nav class="space-x-4 hidden md:flex">
+        <a href="#" class="hover:text-blue-600">Início</a>
+        <a href="#produtos" class="hover:text-blue-600">Produtos</a>
+        <a href="#depoimentos" class="hover:text-blue-600">Depoimentos</a>
+        <a href="#contato" class="hover:text-blue-600">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-blue-500 text-white py-12">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
+      <div class="flex-1">
+        <h2 class="text-3xl md:text-5xl font-bold mb-4">Tudo para o conforto do seu pet 🐶</h2>
+        <p class="mb-6">Produtos de qualidade para deixar seu melhor amigo feliz e estiloso.</p>
+        <button class="bg-white text-blue-500 px-6 py-2 rounded-lg font-semibold">Ver Produtos</button>
+      </div>
+      <div class="flex-1">
+        <img src="https://images.unsplash.com/photo-1601758173928-1965b2e5c7b8" 
+             alt="Pet feliz" 
+             class="rounded-lg shadow-lg w-full">
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section id="produtos" class="py-12">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Nossos Produtos</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Produto 1 -->
+        <div class="bg-white p-4 rounded-lg shadow">
+          <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee" class="rounded mb-4">
+          <h3 class="font-bold text-lg">Caminha Confortável</h3>
+          <p class="text-sm mb-2">Ideal para o descanso do seu pet.</p>
+          <span class="font-bold text-blue-600">R$ 129,90</span>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="bg-white p-4 rounded-lg shadow">
+          <img src="https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a" class="rounded mb-4">
+          <h3 class="font-bold text-lg">Brinquedo Mordedor</h3>
+          <p class="text-sm mb-2">Diversão garantida para cães ativos.</p>
+          <span class="font-bold text-blue-600">R$ 39,90</span>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="bg-white p-4 rounded-lg shadow">
+          <img src="https://images.unsplash.com/photo-1619983081563-430f63602796" class="rounded mb-4">
+          <h3 class="font-bold text-lg">Coleira Estilosa</h3>
+          <p class="text-sm mb-2">Conforto e estilo para passeios.</p>
+          <span class="font-bold text-blue-600">R$ 49,90</span>
+        </div>
+
+        <!-- Produto 4 -->
+        <div class="bg-white p-4 rounded-lg shadow">
+          <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" class="rounded mb-4">
+          <h3 class="font-bold text-lg">Comedouro Premium</h3>
+          <p class="text-sm mb-2">Design moderno e resistente.</p>
+          <span class="font-bold text-blue-600">R$ 79,90</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="bg-gray-200 py-12">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-8">O que nossos clientes dizem</h2>
+
+      <div class="flex flex-col md:flex-row gap-6 justify-center">
+        <div class="bg-white p-6 rounded shadow max-w-sm">
+          <p>"Meu cachorro amou a caminha! Super confortável."</p>
+          <span class="block mt-4 font-bold">— Ana Souza</span>
+        </div>
+
+        <div class="bg-white p-6 rounded shadow max-w-sm">
+          <p>"Ótima qualidade e entrega rápida. Recomendo!"</p>
+          <span class="block mt-4 font-bold">— Carlos Lima</span>
+        </div>
+
+        <div class="bg-white p-6 rounded shadow max-w-sm">
+          <p>"Produtos lindos e bem feitos. Voltarei a comprar."</p>
+          <span class="block mt-4 font-bold">— Juliana Rocha</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-12">
+    <div class="container mx-auto px-4 max-w-xl">
+      <h2 class="text-3xl font-bold text-center mb-6">Contato</h2>
+
+      <div class="mb-6 text-center">
+        <p>Email: contato@petstyle.com</p>
+        <p>Telefone: (11) 99999-9999</p>
+      </div>
+
+      <form class="bg-white p-6 rounded shadow space-y-4">
+        <input type="text" placeholder="Nome" class="w-full border p-2 rounded">
+        <input type="email" placeholder="Email" class="w-full border p-2 rounded">
+        <textarea placeholder="Mensagem" class="w-full border p-2 rounded"></textarea>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded w-full hover:bg-blue-600">
+          Enviar
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-4">
+    <p>&copy; 2026 PetStyle - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
